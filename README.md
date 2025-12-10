@@ -1,71 +1,48 @@
-# lychee README
+# Lychee - Code Combo Extension 🍒
 
-This is the README for your extension "lychee". After writing up a brief description, we recommend including the following sections.
+Make coding fun again! Lychee brings a game-like "Combo Mode" to your VS Code editor.
 
-## Features
+## Features ✨
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+### 🔥 Combo Counter
+Start typing to build up your combo streak! The counter appears in your status bar and tracks your continuous coding flow.
 
-For example if there is an image subfolder under your extension project workspace:
+- **Combo Ready**: Shows up as soon as you start VS Code.
+- **Real-time Tracking**: Updates with every keystroke.
+- **Auto Reset**: Stop typing for **2 seconds**, and your combo resets. Keep the flow going!
 
-\!\[feature X\]\(images/feature-x.png\)
+### 🎨 Visual Feedback
+The status bar icon changes color based on your intensity:
+- **0 - 20**: Normal mode (Keep going!)
+- **20 - 50**: 🟠 **Heating Up!** (Orange)
+- **50+**: 🔴 **Unstoppable!** (Red)
 
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
+## How to Use 🚀
+
+1. Install the extension.
+2. Open any file and start typing.
+3. Look at the bottom right status bar to see your `$(flame) Combo` count rise!
+4. Click the status bar item to manually reset the combo (or just take a 2-second break).
+
+## Commands
+
+- `lychee.helloWorld`: Shows a friendly greeting (and verifies the extension is active).
+- `lychee.resetCombo`: Manually resets your current combo counter to zero.
 
 ## Requirements
 
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
-
-## Extension Settings
-
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
-
-For example:
-
-This extension contributes the following settings:
-
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
+- VS Code 1.105.0 or higher.
 
 ## Known Issues
 
-Calling out known issues can help limit users opening duplicate issues against your extension.
+- None so far! But if you find one, please let us know.
 
 ## Release Notes
 
-Users appreciate release notes as you update your extension.
-
-### 1.0.0
-
-Initial release of ...
-
-### 1.0.1
-
-Fixed issue #.
-
-### 1.1.0
-
-Added features X, Y, and Z.
+### 0.0.1
+- Initial release with Combo Counter and Visual Feedback.
+- Added "Heating Up" and "Unstoppable" color modes.
 
 ---
 
-## Following extension guidelines
-
-Ensure that you've read through the extensions guidelines and follow the best practices for creating your extension.
-
-* [Extension Guidelines](https://code.visualstudio.com/api/references/extension-guidelines)
-
-## Working with Markdown
-
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
-
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
-
-## For more information
-
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
-
-**Enjoy!**
+**Enjoy coding with Lychee!**
