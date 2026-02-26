@@ -35,6 +35,20 @@ export class ComboManager {
         context.subscriptions.push(disposable);
     }
 
+    public deactivate() {
+        if (this._timer) {
+            clearTimeout(this._timer);
+        }
+        this._statusBarItem.dispose();
+    }
+
+    private way(){
+        console.log("This is a placeholder method.");
+        vscode.workspace.textDocuments.forEach(doc => {
+            console.log(`Open document: ${doc.fileName}`);
+        });
+    }
+
     private onDidChangeTextDocument(event: vscode.TextDocumentChangeEvent) {
         // 简单的过滤：如果没有内容变化（例如只是保存），则忽略
         if (event.contentChanges.length === 0) {
