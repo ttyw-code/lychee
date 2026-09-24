@@ -12,3 +12,10 @@ vsc-extension-quickstart.md
 **/*.map
 **/*.ts
 **/.vscode-test.*
+
+# 不该进安装包的工程文件
+.workbuddy/**
+pnpm-lock.yaml
+pnpm-workspace.yaml
+.npmrc
+*.vsix

@@ -1,0 +1,14 @@
+allowBuilds:
+  esbuild: false
+
+# 关闭 pnpm run 之前的"依赖状态检查"：它会为了重写 node_modules/.package-map.json 触发一次安装，
+# 而这个文件在本机偶发变成"只读但可读"（删不掉改不了），一检查就崩，导致 pnpm run compile 直接失败。
+verifyDepsBeforeRun: false
+
+# 默认共享 store（D:\.pnpm-store）里有约 1000 个文件当前账户无权读取（EPERM），
+# 从它链接/复制出来的 node_modules 同样读不了，导致 tsc / eslint 直接起不来。
+# 换成本账户自己的 store，重装后恢复正常。
+# 注：D:\.pnpm-store-70196451 的索引库 index.db 曾被进程锁死（wal 文件 EBUSY），
+# 期间新增依赖会报 "attempt to write a readonly database"；换 store 需要先删 node_modules，
+# 而 VS Code 开着时删不掉，所以先保持这个 store，装新依赖改用 npm/npx 绕过。
+storeDir: D:\.pnpm-store-70196451

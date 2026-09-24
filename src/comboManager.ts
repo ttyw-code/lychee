@@ -29,7 +29,6 @@ export class ComboManager {
         
         // 注册一个重置命令（可选）
         let disposable = vscode.commands.registerCommand('lychee.resetCombo', () => {
-            console.log("Combo reset by user.");
             this.resetCombo();
         });
         context.subscriptions.push(disposable);
@@ -79,7 +78,7 @@ export class ComboManager {
             this._statusBarItem.show();
             
             // 简单的视觉反馈：根据连击数改变颜色
-            if (this._currentCombo > 50) {
+            if (this._currentCombo > 30) {
                 this._statusBarItem.color = '#FF0000'; // 红色 - 火热
                 this._statusBarItem.tooltip = "Unstoppable!";
             } else if (this._currentCombo > 20) {
